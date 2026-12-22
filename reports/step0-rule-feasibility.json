@@ -1,0 +1,300 @@
+{
+  "scope": "Days 1 to 30 only. Day 31 partial tail excluded.",
+  "train_amount_thresholds": {
+    "TRANSFER": {
+      "p99": 10000000.0,
+      "p999": 25530006.741800692
+    },
+    "CASH_OUT": {
+      "p99": 578907.3220000002,
+      "p999": 819208.9415600483
+    }
+  },
+  "destination_prior_rows_profile": [
+    {
+      "destination_prior_rows": "0",
+      "rows": 2769732,
+      "fraud": 5025,
+      "fraud_rate_pct": 0.181425
+    },
+    {
+      "destination_prior_rows": "1",
+      "rows": 456619,
+      "fraud": 548,
+      "fraud_rate_pct": 0.120013
+    },
+    {
+      "destination_prior_rows": "2_to_4",
+      "rows": 975220,
+      "fraud": 942,
+      "fraud_rate_pct": 0.096594
+    },
+    {
+      "destination_prior_rows": "5_to_9",
+      "rows": 940713,
+      "fraud": 689,
+      "fraud_rate_pct": 0.073242
+    },
+    {
+      "destination_prior_rows": "10_plus",
+      "rows": 1220064,
+      "fraud": 737,
+      "fraud_rate_pct": 0.060407
+    }
+  ],
+  "rules_by_period": {
+    "destination_prior_24h_rows_gte_5": {
+      "train_days_1_20": {
+        "alerts": 341763,
+        "alerts_per_day": 17088.15,
+        "fraud_caught": 124,
+        "precision_pct": 0.0363,
+        "recall_pct": 2.3182
+      },
+      "validation_days_21_25": {
+        "alerts": 0,
+        "alerts_per_day": 0.0,
+        "fraud_caught": 0,
+        "precision_pct": null,
+        "recall_pct": 0.0
+      },
+      "test_days_26_30": {
+        "alerts": 0,
+        "alerts_per_day": 0.0,
+        "fraud_caught": 0,
+        "precision_pct": null,
+        "recall_pct": 0.0
+      }
+    },
+    "destination_prior_24h_rows_gte_10": {
+      "train_days_1_20": {
+        "alerts": 120364,
+        "alerts_per_day": 6018.2,
+        "fraud_caught": 39,
+        "precision_pct": 0.0324,
+        "recall_pct": 0.7291
+      },
+      "validation_days_21_25": {
+        "alerts": 0,
+        "alerts_per_day": 0.0,
+        "fraud_caught": 0,
+        "precision_pct": null,
+        "recall_pct": 0.0
+      },
+      "test_days_26_30": {
+        "alerts": 0,
+        "alerts_per_day": 0.0,
+        "fraud_caught": 0,
+        "precision_pct": null,
+        "recall_pct": 0.0
+      }
+    },
+    "destination_current_step_rows_gte_5": {
+      "train_days_1_20": {
+        "alerts": 34818,
+        "alerts_per_day": 1740.9,
+        "fraud_caught": 10,
+        "precision_pct": 0.0287,
+        "recall_pct": 0.187
+      },
+      "validation_days_21_25": {
+        "alerts": 0,
+        "alerts_per_day": 0.0,
+        "fraud_caught": 0,
+        "precision_pct": null,
+        "recall_pct": 0.0
+      },
+      "test_days_26_30": {
+        "alerts": 0,
+        "alerts_per_day": 0.0,
+        "fraud_caught": 0,
+        "precision_pct": null,
+        "recall_pct": 0.0
+      }
+    },
+    "destination_first_seen_and_transfer_or_cashout": {
+      "train_days_1_20": {
+        "alerts": 400680,
+        "alerts_per_day": 20034.0,
+        "fraud_caught": 3389,
+        "precision_pct": 0.8458,
+        "recall_pct": 63.3576
+      },
+      "validation_days_21_25": {
+        "alerts": 14098,
+        "alerts_per_day": 2819.6,
+        "fraud_caught": 788,
+        "precision_pct": 5.5894,
+        "recall_pct": 62.3418
+      },
+      "test_days_26_30": {
+        "alerts": 7697,
+        "alerts_per_day": 1539.4,
+        "fraud_caught": 848,
+        "precision_pct": 11.0173,
+        "recall_pct": 63.8554
+      }
+    },
+    "amount_gte_train_type_p99": {
+      "train_days_1_20": {
+        "alerts": 26743,
+        "alerts_per_day": 1337.15,
+        "fraud_caught": 1250,
+        "precision_pct": 4.6741,
+        "recall_pct": 23.3689
+      },
+      "validation_days_21_25": {
+        "alerts": 686,
+        "alerts_per_day": 137.2,
+        "fraud_caught": 308,
+        "precision_pct": 44.898,
+        "recall_pct": 24.3671
+      },
+      "test_days_26_30": {
+        "alerts": 584,
+        "alerts_per_day": 116.8,
+        "fraud_caught": 330,
+        "precision_pct": 56.5068,
+        "recall_pct": 24.8494
+      }
+    },
+    "amount_gte_train_type_p999": {
+      "train_days_1_20": {
+        "alerts": 2637,
+        "alerts_per_day": 131.85,
+        "fraud_caught": 993,
+        "precision_pct": 37.6564,
+        "recall_pct": 18.5642
+      },
+      "validation_days_21_25": {
+        "alerts": 252,
+        "alerts_per_day": 50.4,
+        "fraud_caught": 236,
+        "precision_pct": 93.6508,
+        "recall_pct": 18.6709
+      },
+      "test_days_26_30": {
+        "alerts": 244,
+        "alerts_per_day": 48.8,
+        "fraud_caught": 240,
+        "precision_pct": 98.3607,
+        "recall_pct": 18.0723
+      }
+    },
+    "night_hour_0_to_7": {
+      "train_days_1_20": {
+        "alerts": 68985,
+        "alerts_per_day": 3449.25,
+        "fraud_caught": 1770,
+        "precision_pct": 2.5658,
+        "recall_pct": 33.0903
+      },
+      "validation_days_21_25": {
+        "alerts": 5936,
+        "alerts_per_day": 1187.2,
+        "fraud_caught": 436,
+        "precision_pct": 7.345,
+        "recall_pct": 34.4937
+      },
+      "test_days_26_30": {
+        "alerts": 5330,
+        "alerts_per_day": 1066.0,
+        "fraud_caught": 454,
+        "precision_pct": 8.5178,
+        "recall_pct": 34.1867
+      }
+    },
+    "first_seen_destination_and_amount_gte_train_type_p99": {
+      "train_days_1_20": {
+        "alerts": 4343,
+        "alerts_per_day": 217.15,
+        "fraud_caught": 404,
+        "precision_pct": 9.3023,
+        "recall_pct": 7.5528
+      },
+      "validation_days_21_25": {
+        "alerts": 144,
+        "alerts_per_day": 28.8,
+        "fraud_caught": 95,
+        "precision_pct": 65.9722,
+        "recall_pct": 7.5158
+      },
+      "test_days_26_30": {
+        "alerts": 160,
+        "alerts_per_day": 32.0,
+        "fraud_caught": 121,
+        "precision_pct": 75.625,
+        "recall_pct": 9.1114
+      }
+    },
+    "first_seen_destination_and_night_and_transfer_or_cashout": {
+      "train_days_1_20": {
+        "alerts": 8012,
+        "alerts_per_day": 400.6,
+        "fraud_caught": 1126,
+        "precision_pct": 14.0539,
+        "recall_pct": 21.0507
+      },
+      "validation_days_21_25": {
+        "alerts": 364,
+        "alerts_per_day": 72.8,
+        "fraud_caught": 274,
+        "precision_pct": 75.2747,
+        "recall_pct": 21.6772
+      },
+      "test_days_26_30": {
+        "alerts": 467,
+        "alerts_per_day": 93.4,
+        "fraud_caught": 290,
+        "precision_pct": 62.0985,
+        "recall_pct": 21.8373
+      }
+    },
+    "amount_gte_train_type_p99_and_night": {
+      "train_days_1_20": {
+        "alerts": 545,
+        "alerts_per_day": 27.25,
+        "fraud_caught": 435,
+        "precision_pct": 79.8165,
+        "recall_pct": 8.1324
+      },
+      "validation_days_21_25": {
+        "alerts": 115,
+        "alerts_per_day": 23.0,
+        "fraud_caught": 112,
+        "precision_pct": 97.3913,
+        "recall_pct": 8.8608
+      },
+      "test_days_26_30": {
+        "alerts": 127,
+        "alerts_per_day": 25.4,
+        "fraud_caught": 120,
+        "precision_pct": 94.4882,
+        "recall_pct": 9.0361
+      }
+    },
+    "transfer_or_cashout_only": {
+      "train_days_1_20": {
+        "alerts": 2636255,
+        "alerts_per_day": 131812.75,
+        "fraud_caught": 5349,
+        "precision_pct": 0.2029,
+        "recall_pct": 100.0
+      },
+      "validation_days_21_25": {
+        "alerts": 90604,
+        "alerts_per_day": 18120.8,
+        "fraud_caught": 1264,
+        "precision_pct": 1.3951,
+        "recall_pct": 100.0
+      },
+      "test_days_26_30": {
+        "alerts": 43278,
+        "alerts_per_day": 8655.6,
+        "fraud_caught": 1328,
+        "precision_pct": 3.0685,
+        "recall_pct": 100.0
+      }
+    }
+  }
+}
