@@ -1,0 +1,254 @@
+{
+  "days": 30,
+  "bronze_rows": 6362348,
+  "batches": 720,
+  "silver_rows": 6362348,
+  "gold_fact_rows": 6362348,
+  "accounts": 9073460,
+  "scored": 2770137,
+  "signal_amount_fired": 28013,
+  "alerts_selected": 3000,
+  "fraud_labels": 7941,
+  "daily": [
+    {
+      "day": 1,
+      "transactions": 574255,
+      "fraud": 271,
+      "alerts": 100,
+      "precision": 0.34,
+      "recall": 0.12546125461254612
+    },
+    {
+      "day": 2,
+      "transactions": 455238,
+      "fraud": 309,
+      "alerts": 100,
+      "precision": 0.47,
+      "recall": 0.15210355987055016
+    },
+    {
+      "day": 3,
+      "transactions": 1070,
+      "fraud": 310,
+      "alerts": 100,
+      "precision": 0.95,
+      "recall": 0.3064516129032258
+    },
+    {
+      "day": 4,
+      "transactions": 28240,
+      "fraud": 262,
+      "alerts": 100,
+      "precision": 0.64,
+      "recall": 0.24427480916030533
+    },
+    {
+      "day": 5,
+      "transactions": 9789,
+      "fraud": 252,
+      "alerts": 100,
+      "precision": 0.59,
+      "recall": 0.23412698412698413
+    },
+    {
+      "day": 6,
+      "transactions": 441005,
+      "fraud": 228,
+      "alerts": 100,
+      "precision": 0.5,
+      "recall": 0.21929824561403508
+    },
+    {
+      "day": 7,
+      "transactions": 420583,
+      "fraud": 272,
+      "alerts": 100,
+      "precision": 0.53,
+      "recall": 0.1948529411764706
+    },
+    {
+      "day": 8,
+      "transactions": 449637,
+      "fraud": 278,
+      "alerts": 100,
+      "precision": 0.47,
+      "recall": 0.16906474820143885
+    },
+    {
+      "day": 9,
+      "transactions": 417919,
+      "fraud": 255,
+      "alerts": 100,
+      "precision": 0.5,
+      "recall": 0.19607843137254902
+    },
+    {
+      "day": 10,
+      "transactions": 392945,
+      "fraud": 282,
+      "alerts": 100,
+      "precision": 0.45,
+      "recall": 0.1595744680851064
+    },
+    {
+      "day": 11,
+      "transactions": 417859,
+      "fraud": 262,
+      "alerts": 100,
+      "precision": 0.54,
+      "recall": 0.20610687022900764
+    },
+    {
+      "day": 12,
+      "transactions": 349776,
+      "fraud": 298,
+      "alerts": 100,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "day": 13,
+      "transactions": 428583,
+      "fraud": 242,
+      "alerts": 100,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "day": 14,
+      "transactions": 397876,
+      "fraud": 246,
+      "alerts": 100,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "day": 15,
+      "transactions": 401282,
+      "fraud": 250,
+      "alerts": 100,
+      "precision": 0.45,
+      "recall": 0.18
+    },
+    {
+      "day": 16,
+      "transactions": 375594,
+      "fraud": 252,
+      "alerts": 100,
+      "precision": 0.07,
+      "recall": 0.027777777777777776
+    },
+    {
+      "day": 17,
+      "transactions": 425766,
+      "fraud": 320,
+      "alerts": 100,
+      "precision": 0.81,
+      "recall": 0.253125
+    },
+    {
+      "day": 18,
+      "transactions": 20999,
+      "fraud": 268,
+      "alerts": 100,
+      "precision": 0.74,
+      "recall": 0.27611940298507465
+    },
+    {
+      "day": 19,
+      "transactions": 11300,
+      "fraud": 256,
+      "alerts": 100,
+      "precision": 0.75,
+      "recall": 0.29296875
+    },
+    {
+      "day": 20,
+      "transactions": 19727,
+      "fraud": 236,
+      "alerts": 100,
+      "precision": 0.56,
+      "recall": 0.23728813559322035
+    },
+    {
+      "day": 21,
+      "transactions": 24593,
+      "fraud": 272,
+      "alerts": 100,
+      "precision": 0.71,
+      "recall": 0.2610294117647059
+    },
+    {
+      "day": 22,
+      "transactions": 53437,
+      "fraud": 256,
+      "alerts": 100,
+      "precision": 0.6,
+      "recall": 0.234375
+    },
+    {
+      "day": 23,
+      "transactions": 51012,
+      "fraud": 216,
+      "alerts": 100,
+      "precision": 0.46,
+      "recall": 0.21296296296296297
+    },
+    {
+      "day": 24,
+      "transactions": 32709,
+      "fraud": 280,
+      "alerts": 100,
+      "precision": 0.61,
+      "recall": 0.21785714285714286
+    },
+    {
+      "day": 25,
+      "transactions": 57853,
+      "fraud": 240,
+      "alerts": 100,
+      "precision": 0.58,
+      "recall": 0.24166666666666667
+    },
+    {
+      "day": 26,
+      "transactions": 13885,
+      "fraud": 272,
+      "alerts": 100,
+      "precision": 0.66,
+      "recall": 0.2426470588235294
+    },
+    {
+      "day": 27,
+      "transactions": 8578,
+      "fraud": 280,
+      "alerts": 100,
+      "precision": 0.66,
+      "recall": 0.2357142857142857
+    },
+    {
+      "day": 28,
+      "transactions": 14661,
+      "fraud": 248,
+      "alerts": 100,
+      "precision": 0.59,
+      "recall": 0.23790322580645162
+    },
+    {
+      "day": 29,
+      "transactions": 54890,
+      "fraud": 260,
+      "alerts": 100,
+      "precision": 0.69,
+      "recall": 0.2653846153846154
+    },
+    {
+      "day": 30,
+      "transactions": 11287,
+      "fraud": 268,
+      "alerts": 100,
+      "precision": 0.68,
+      "recall": 0.2537313432835821
+    }
+  ]
+}
