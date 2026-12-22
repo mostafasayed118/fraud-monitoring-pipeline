@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pipeline-fixture:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: fraud
+          POSTGRES_USER: fraud
+          POSTGRES_PASSWORD: fraud_local_only
+        ports:
+          - 54329:5432
+        options: >-
+          --health-cmd "pg_isready -U fraud -d fraud"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://fraud:fraud_local_only@localhost:54329/fraud
+      FRAUD_DATA_ZIP: ci-fixture.zip
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install "psycopg[binary]>=3.2"
+      - name: Syntax check
+        run: python -m compileall -q scripts airflow
+      - name: Build synthetic fixture (real PaySim needs Kaggle access)
+        run: python scripts/make_ci_fixture.py ci-fixture.zip
+      - name: Run pipeline on fixture, days 1-2
+        run: python scripts/run_batch.py --days 2
+      - name: Rerun must be idempotent
+        run: |
+          cp output/batch-summary.json /tmp/first.json
+          python scripts/run_batch.py --days 2
+          diff /tmp/first.json output/batch-summary.json
+      - name: Data quality tests
+        run: python scripts/dq_tests.py
