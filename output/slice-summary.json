@@ -1,0 +1,36 @@
+{
+  "bronze_rows": 1030563,
+  "batches": 72,
+  "silver_rows": 1030563,
+  "gold_fact_rows": 1030563,
+  "accounts": 1470248,
+  "scored": 454386,
+  "signal_amount_fired": 4894,
+  "alerts_selected": 300,
+  "daily": [
+    {
+      "day": 1,
+      "transactions": 574255,
+      "fraud": 271,
+      "alerts": 100,
+      "precision": 0.34,
+      "recall": 0.12546125461254612
+    },
+    {
+      "day": 2,
+      "transactions": 455238,
+      "fraud": 309,
+      "alerts": 100,
+      "precision": 0.47,
+      "recall": 0.15210355987055016
+    },
+    {
+      "day": 3,
+      "transactions": 1070,
+      "fraud": 310,
+      "alerts": 100,
+      "precision": 0.95,
+      "recall": 0.3064516129032258
+    }
+  ]
+}
