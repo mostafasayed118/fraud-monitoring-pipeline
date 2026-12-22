@@ -1,0 +1,53 @@
+// Fraud Monitoring DAX measures.
+// Table names match the CSV imports in powerbi/data/.
+// agg_fraud_daily grain: simulation_day x scoring_strategy x alert_budget.
+// Precision and recall are recomputed from counts, never averaged from
+// the stored daily ratios, so period totals match the session A report.
+
+Alerts = SUM ( agg_fraud_daily[alerts] )
+
+Fraud Caught =
+SUMX (
+    agg_fraud_daily,
+    ROUND ( agg_fraud_daily[alert_precision] * agg_fraud_daily[alerts], 0 )
+)
+
+Fraud Total =
+SUMX (
+    VALUES ( agg_fraud_daily[simulation_day] ),
+    CALCULATE ( MAX ( agg_fraud_daily[fraud_labels] ) )
+)
+
+Precision = DIVIDE ( [Fraud Caught], [Alerts] )
+
+Recall = DIVIDE ( [Fraud Caught], [Fraud Total] )
+
+Flagged Amount = SUM ( agg_fraud_daily[flagged_amount] )
+
+Fraud Amount Caught = SUM ( agg_fraud_daily[fraud_amount_caught] )
+
+// Alert queue checks, against alert_queue_rules_v1 (rules_v1, both budgets).
+Queue Alerts = COUNTROWS ( alert_queue_rules_v1 )
+
+Queue Fraud Caught =
+COUNTROWS ( FILTER ( alert_queue_rules_v1, alert_queue_rules_v1[is_fraud_label] = TRUE () ) )
+
+Queue Precision = DIVIDE ( [Queue Fraud Caught], [Queue Alerts] )
+
+Signal Amount Share =
+DIVIDE (
+    COUNTROWS ( FILTER ( alert_queue_rules_v1, alert_queue_rules_v1[signal_amount] = TRUE () ) ),
+    [Queue Alerts]
+)
+
+Signal First Seen Share =
+DIVIDE (
+    COUNTROWS ( FILTER ( alert_queue_rules_v1, alert_queue_rules_v1[signal_first_seen] = TRUE () ) ),
+    [Queue Alerts]
+)
+
+Signal Night Share =
+DIVIDE (
+    COUNTROWS ( FILTER ( alert_queue_rules_v1, alert_queue_rules_v1[signal_night_modifier] = TRUE () ) ),
+    [Queue Alerts]
+)

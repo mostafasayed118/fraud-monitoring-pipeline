@@ -1,0 +1,10 @@
+period,signal,fired,coverage_pct,fraud_captured,capture_pct,precision_pct,lift
+train days 1-20 (in-sample),amount_p99,26743,1.0144,1250,23.3689,4.6741,23.0364
+train days 1-20 (in-sample),first_seen_destination,400680,15.1988,3389,63.3576,0.8458,4.1686
+train days 1-20 (in-sample),night_modifier,8397,0.3185,1429,26.7153,17.0180,83.8731
+validation days 21-25,amount_p99,686,0.7571,308,24.3671,44.8980,32.1830
+validation days 21-25,first_seen_destination,14098,15.5600,788,62.3418,5.5894,4.0065
+validation days 21-25,night_modifier,444,0.4900,351,27.7690,79.0541,56.6662
+test days 26-30,amount_p99,584,1.3494,330,24.8494,56.5068,18.4149
+test days 26-30,first_seen_destination,7697,17.7850,848,63.8554,11.0173,3.5904
+test days 26-30,night_modifier,547,1.2639,363,27.3343,66.3620,21.6266

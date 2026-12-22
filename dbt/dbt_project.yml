@@ -1,0 +1,15 @@
+name: fraud_monitoring
+version: "1.0.0"
+config-version: 2
+profile: fraud_monitoring
+model-paths: ["models"]
+macro-paths: ["macros"]
+models:
+  fraud_monitoring:
+    silver:
+      +materialized: table
+      +schema: dbt_silver
+    gold:
+      +materialized: table
+      +schema: dbt_gold
+test-paths: ["tests"]

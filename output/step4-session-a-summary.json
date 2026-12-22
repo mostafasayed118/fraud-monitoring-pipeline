@@ -1,0 +1,447 @@
+{
+  "weights": [
+    85,
+    10,
+    5
+  ],
+  "grid": [
+    {
+      "w_amount": 90,
+      "w_first": 10,
+      "w_night": 0,
+      "alerts": 500,
+      "fraud_caught": 266,
+      "precision": 0.532
+    },
+    {
+      "w_amount": 85,
+      "w_first": 10,
+      "w_night": 5,
+      "alerts": 500,
+      "fraud_caught": 285,
+      "precision": 0.57
+    },
+    {
+      "w_amount": 80,
+      "w_first": 10,
+      "w_night": 10,
+      "alerts": 500,
+      "fraud_caught": 274,
+      "precision": 0.548
+    },
+    {
+      "w_amount": 80,
+      "w_first": 20,
+      "w_night": 0,
+      "alerts": 500,
+      "fraud_caught": 163,
+      "precision": 0.326
+    },
+    {
+      "w_amount": 75,
+      "w_first": 20,
+      "w_night": 5,
+      "alerts": 500,
+      "fraud_caught": 168,
+      "precision": 0.336
+    },
+    {
+      "w_amount": 70,
+      "w_first": 20,
+      "w_night": 10,
+      "alerts": 500,
+      "fraud_caught": 212,
+      "precision": 0.424
+    },
+    {
+      "w_amount": 70,
+      "w_first": 30,
+      "w_night": 0,
+      "alerts": 500,
+      "fraud_caught": 163,
+      "precision": 0.326
+    },
+    {
+      "w_amount": 65,
+      "w_first": 30,
+      "w_night": 5,
+      "alerts": 500,
+      "fraud_caught": 168,
+      "precision": 0.336
+    },
+    {
+      "w_amount": 60,
+      "w_first": 30,
+      "w_night": 10,
+      "alerts": 500,
+      "fraud_caught": 175,
+      "precision": 0.35
+    },
+    {
+      "w_amount": 60,
+      "w_first": 40,
+      "w_night": 0,
+      "alerts": 500,
+      "fraud_caught": 163,
+      "precision": 0.326
+    },
+    {
+      "w_amount": 55,
+      "w_first": 40,
+      "w_night": 5,
+      "alerts": 500,
+      "fraud_caught": 170,
+      "precision": 0.34
+    },
+    {
+      "w_amount": 50,
+      "w_first": 40,
+      "w_night": 10,
+      "alerts": 500,
+      "fraud_caught": 180,
+      "precision": 0.36
+    }
+  ],
+  "metrics": [
+    {
+      "period": "train days 1-20 (in-sample)",
+      "strategy": "amount_only",
+      "budget": 100,
+      "alerts": 2000,
+      "fraud_caught": 936,
+      "fraud_total": 5349,
+      "transactions": 6039443,
+      "precision": 0.468,
+      "recall": 0.17498597868760515,
+      "fraud_amount_caught": 3600841177.42
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "strategy": "random",
+      "budget": 100,
+      "alerts": 2000,
+      "fraud_caught": 106,
+      "fraud_total": 5349,
+      "transactions": 6039443,
+      "precision": 0.053,
+      "recall": 0.01981678818470742,
+      "fraud_amount_caught": 175803995.38
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "strategy": "rules_v1",
+      "budget": 100,
+      "alerts": 2000,
+      "fraud_caught": 793,
+      "fraud_total": 5349,
+      "transactions": 6039443,
+      "precision": 0.3965,
+      "recall": 0.14825200972144326,
+      "fraud_amount_caught": 3254674908.62
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "strategy": "amount_only",
+      "budget": 500,
+      "alerts": 9929,
+      "fraud_caught": 1356,
+      "fraud_total": 5349,
+      "transactions": 6039443,
+      "precision": 0.13656964447577802,
+      "recall": 0.25350532809871,
+      "fraud_amount_caught": 4122010665.56
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "strategy": "random",
+      "budget": 500,
+      "alerts": 9929,
+      "fraud_caught": 441,
+      "fraud_total": 5349,
+      "transactions": 6039443,
+      "precision": 0.04441534897774197,
+      "recall": 0.08244531688166012,
+      "fraud_amount_caught": 598242422.6
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "strategy": "rules_v1",
+      "budget": 500,
+      "alerts": 9929,
+      "fraud_caught": 1483,
+      "fraud_total": 5349,
+      "transactions": 6039443,
+      "precision": 0.14936045926075134,
+      "recall": 0.2772480837539727,
+      "fraud_amount_caught": 4833298559.32
+    },
+    {
+      "period": "validation days 21-25",
+      "strategy": "amount_only",
+      "budget": 100,
+      "alerts": 500,
+      "fraud_caught": 296,
+      "fraud_total": 1264,
+      "transactions": 219604,
+      "precision": 0.592,
+      "recall": 0.23417721518987342,
+      "fraud_amount_caught": 914136100.14
+    },
+    {
+      "period": "validation days 21-25",
+      "strategy": "random",
+      "budget": 100,
+      "alerts": 500,
+      "fraud_caught": 9,
+      "fraud_total": 1264,
+      "transactions": 219604,
+      "precision": 0.018,
+      "recall": 0.007120253164556962,
+      "fraud_amount_caught": 4586008.63
+    },
+    {
+      "period": "validation days 21-25",
+      "strategy": "rules_v1",
+      "budget": 100,
+      "alerts": 500,
+      "fraud_caught": 285,
+      "fraud_total": 1264,
+      "transactions": 219604,
+      "precision": 0.57,
+      "recall": 0.2254746835443038,
+      "fraud_amount_caught": 1066622287.37
+    },
+    {
+      "period": "validation days 21-25",
+      "strategy": "amount_only",
+      "budget": 500,
+      "alerts": 2500,
+      "fraud_caught": 356,
+      "fraud_total": 1264,
+      "transactions": 219604,
+      "precision": 0.1424,
+      "recall": 0.28164556962025317,
+      "fraud_amount_caught": 1024627636.81
+    },
+    {
+      "period": "validation days 21-25",
+      "strategy": "random",
+      "budget": 500,
+      "alerts": 2500,
+      "fraud_caught": 41,
+      "fraud_total": 1264,
+      "transactions": 219604,
+      "precision": 0.0164,
+      "recall": 0.03243670886075949,
+      "fraud_amount_caught": 55253574.87
+    },
+    {
+      "period": "validation days 21-25",
+      "strategy": "rules_v1",
+      "budget": 500,
+      "alerts": 2500,
+      "fraud_caught": 426,
+      "fraud_total": 1264,
+      "transactions": 219604,
+      "precision": 0.1704,
+      "recall": 0.3370253164556962,
+      "fraud_amount_caught": 1323980721.85
+    },
+    {
+      "period": "test days 26-30",
+      "strategy": "amount_only",
+      "budget": 100,
+      "alerts": 500,
+      "fraud_caught": 328,
+      "fraud_total": 1328,
+      "transactions": 103301,
+      "precision": 0.656,
+      "recall": 0.2469879518072289,
+      "fraud_amount_caught": 1394166194.39
+    },
+    {
+      "period": "test days 26-30",
+      "strategy": "random",
+      "budget": 100,
+      "alerts": 500,
+      "fraud_caught": 20,
+      "fraud_total": 1328,
+      "transactions": 103301,
+      "precision": 0.04,
+      "recall": 0.015060240963855422,
+      "fraud_amount_caught": 38433679.16
+    },
+    {
+      "period": "test days 26-30",
+      "strategy": "rules_v1",
+      "budget": 100,
+      "alerts": 500,
+      "fraud_caught": 354,
+      "fraud_total": 1328,
+      "transactions": 103301,
+      "precision": 0.708,
+      "recall": 0.26656626506024095,
+      "fraud_amount_caught": 1662509692.35
+    },
+    {
+      "period": "test days 26-30",
+      "strategy": "amount_only",
+      "budget": 500,
+      "alerts": 2500,
+      "fraud_caught": 430,
+      "fraud_total": 1328,
+      "transactions": 103301,
+      "precision": 0.172,
+      "recall": 0.32379518072289154,
+      "fraud_amount_caught": 1654164085.93
+    },
+    {
+      "period": "test days 26-30",
+      "strategy": "random",
+      "budget": 500,
+      "alerts": 2500,
+      "fraud_caught": 107,
+      "fraud_total": 1328,
+      "transactions": 103301,
+      "precision": 0.0428,
+      "recall": 0.08057228915662651,
+      "fraud_amount_caught": 219125776.11
+    },
+    {
+      "period": "test days 26-30",
+      "strategy": "rules_v1",
+      "budget": 500,
+      "alerts": 2500,
+      "fraud_caught": 535,
+      "fraud_total": 1328,
+      "transactions": 103301,
+      "precision": 0.214,
+      "recall": 0.40286144578313254,
+      "fraud_amount_caught": 1977768307.91
+    }
+  ],
+  "signals": [
+    {
+      "period": "train days 1-20 (in-sample)",
+      "signal": "amount p99",
+      "fired": 26743,
+      "coverage_pct": 1.0144314567445107,
+      "fraud_captured": 1250,
+      "capture_pct": 23.36885399140026,
+      "precision_pct": 4.67412033055379,
+      "lift": 23.036405107541746
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "signal": "first-seen destination",
+      "fired": 400680,
+      "coverage_pct": 15.198833193298828,
+      "fraud_captured": 3389,
+      "capture_pct": 63.35763694148439,
+      "precision_pct": 0.845812119397025,
+      "lift": 4.168585583886715
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "signal": "night modifier",
+      "fired": 8397,
+      "coverage_pct": 0.318520021773311,
+      "fraud_captured": 1429,
+      "capture_pct": 26.71527388296878,
+      "precision_pct": 17.01798261283792,
+      "lift": 83.8731384427127
+    },
+    {
+      "period": "train days 1-20 (in-sample)",
+      "signal": "overlap",
+      "eligible": 2636255,
+      "fraud": 5349,
+      "amount_and_first": 4343,
+      "amount_and_night": 545,
+      "first_and_night": 8012,
+      "any_signal": 423080
+    },
+    {
+      "period": "validation days 21-25",
+      "signal": "amount p99",
+      "fired": 686,
+      "coverage_pct": 0.7571409650788045,
+      "fraud_captured": 308,
+      "capture_pct": 24.367088607594937,
+      "precision_pct": 44.89795918367347,
+      "lift": 32.18302764143632
+    },
+    {
+      "period": "validation days 21-25",
+      "signal": "first-seen destination",
+      "fired": 14098,
+      "coverage_pct": 15.56001942519094,
+      "fraud_captured": 788,
+      "capture_pct": 62.34177215189873,
+      "precision_pct": 5.589445311391687,
+      "lift": 4.00653562494725
+    },
+    {
+      "period": "validation days 21-25",
+      "signal": "night modifier",
+      "fired": 444,
+      "coverage_pct": 0.49004458964284137,
+      "fraud_captured": 351,
+      "capture_pct": 27.768987341772153,
+      "precision_pct": 79.05405405405405,
+      "lift": 56.66624615121451
+    },
+    {
+      "period": "validation days 21-25",
+      "signal": "overlap",
+      "eligible": 90604,
+      "fraud": 1264,
+      "amount_and_first": 144,
+      "amount_and_night": 115,
+      "first_and_night": 364,
+      "any_signal": 14640
+    },
+    {
+      "period": "test days 26-30",
+      "signal": "amount p99",
+      "fired": 584,
+      "coverage_pct": 1.3494154073663294,
+      "fraud_captured": 330,
+      "capture_pct": 24.849397590361445,
+      "precision_pct": 56.50684931506849,
+      "lift": 18.41493542663806
+    },
+    {
+      "period": "test days 26-30",
+      "signal": "first-seen destination",
+      "fired": 7697,
+      "coverage_pct": 17.78501779194972,
+      "fraud_captured": 848,
+      "capture_pct": 63.855421686746986,
+      "precision_pct": 11.017279459529687,
+      "lift": 3.5904052744693207
+    },
+    {
+      "period": "test days 26-30",
+      "signal": "night modifier",
+      "fired": 547,
+      "coverage_pct": 1.2639216229955172,
+      "fraud_captured": 363,
+      "capture_pct": 27.33433734939759,
+      "precision_pct": 66.36197440585009,
+      "lift": 21.626607894099248
+    },
+    {
+      "period": "test days 26-30",
+      "signal": "overlap",
+      "eligible": 43278,
+      "fraud": 1328,
+      "amount_and_first": 160,
+      "amount_and_night": 127,
+      "first_and_night": 467,
+      "any_signal": 8121
+    }
+  ],
+  "feat_rows": 6362348,
+  "runtime_seconds": 317.2
+}

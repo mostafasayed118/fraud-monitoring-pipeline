@@ -1,0 +1,700 @@
+{
+  "source": {
+    "dataset": "PaySim synthetic financial dataset for fraud detection",
+    "kaggle_slug": "ealaxi/paysim1",
+    "input_file": "paysim1.zip",
+    "input_sha256": "f7eef9ffad5cfa64a034143a5c9b30491d189420b273d5ad5723ca40b596613d",
+    "input_bytes": 186385561
+  },
+  "shape": {
+    "rows": 6362620,
+    "columns": 11
+  },
+  "columns": [
+    "step",
+    "type",
+    "amount",
+    "nameOrig",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "nameDest",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "isFraud",
+    "isFlaggedFraud"
+  ],
+  "nulls": {
+    "step": 0,
+    "type": 0,
+    "amount": 0,
+    "nameOrig": 0,
+    "oldbalanceOrg": 0,
+    "newbalanceOrig": 0,
+    "nameDest": 0,
+    "oldbalanceDest": 0,
+    "newbalanceDest": 0,
+    "isFraud": 0,
+    "isFlaggedFraud": 0
+  },
+  "exact_duplicate_rows": 0,
+  "step": {
+    "min": 1,
+    "max": 743,
+    "unique_steps": 743,
+    "missing_steps": [],
+    "rows_per_step_min": 2,
+    "rows_per_step_median": 529.0,
+    "rows_per_step_max": 51352
+  },
+  "fraud": {
+    "fraud_rows": 8213,
+    "fraud_rate_pct": 0.129082,
+    "flagged_rows": 16,
+    "flagged_and_fraud_rows": 16
+  },
+  "by_type": [
+    {
+      "type": "CASH_IN",
+      "rows": 1399284,
+      "fraud": 0,
+      "fraud_rate_pct": 0.0,
+      "amount_sum": 236367391912.46,
+      "amount_median": 143427.71
+    },
+    {
+      "type": "CASH_OUT",
+      "rows": 2237500,
+      "fraud": 4116,
+      "fraud_rate_pct": 0.183955,
+      "amount_sum": 394412995224.49,
+      "amount_median": 147072.18
+    },
+    {
+      "type": "DEBIT",
+      "rows": 41432,
+      "fraud": 0,
+      "fraud_rate_pct": 0.0,
+      "amount_sum": 227199221.28,
+      "amount_median": 3048.99
+    },
+    {
+      "type": "PAYMENT",
+      "rows": 2151495,
+      "fraud": 0,
+      "fraud_rate_pct": 0.0,
+      "amount_sum": 28093371138.37,
+      "amount_median": 9482.19
+    },
+    {
+      "type": "TRANSFER",
+      "rows": 532909,
+      "fraud": 4097,
+      "fraud_rate_pct": 0.768799,
+      "amount_sum": 485291987263.17,
+      "amount_median": 486308.39
+    }
+  ],
+  "by_day": [
+    {
+      "day": "1",
+      "rows": 574255,
+      "fraud": 271,
+      "fraud_rate_pct": 0.047192,
+      "amount_sum": 92131865625.65,
+      "amount_median": 75414.18
+    },
+    {
+      "day": "2",
+      "rows": 455238,
+      "fraud": 309,
+      "fraud_rate_pct": 0.067877,
+      "amount_sum": 71238642397.16,
+      "amount_median": 79713.8
+    },
+    {
+      "day": "3",
+      "rows": 1070,
+      "fraud": 310,
+      "fraud_rate_pct": 28.971963,
+      "amount_sum": 447084472.63,
+      "amount_median": 28624.55
+    },
+    {
+      "day": "4",
+      "rows": 28240,
+      "fraud": 262,
+      "fraud_rate_pct": 0.927762,
+      "amount_sum": 3830547360.59,
+      "amount_median": 19525.86
+    },
+    {
+      "day": "5",
+      "rows": 9789,
+      "fraud": 252,
+      "fraud_rate_pct": 2.574318,
+      "amount_sum": 1325133839.05,
+      "amount_median": 14717.55
+    },
+    {
+      "day": "6",
+      "rows": 441005,
+      "fraud": 228,
+      "fraud_rate_pct": 0.0517,
+      "amount_sum": 73409986368.34,
+      "amount_median": 84009.41
+    },
+    {
+      "day": "7",
+      "rows": 420583,
+      "fraud": 272,
+      "fraud_rate_pct": 0.064672,
+      "amount_sum": 67070777584.77,
+      "amount_median": 79233.39
+    },
+    {
+      "day": "8",
+      "rows": 449637,
+      "fraud": 278,
+      "fraud_rate_pct": 0.061828,
+      "amount_sum": 70030598500.48,
+      "amount_median": 76098.97
+    },
+    {
+      "day": "9",
+      "rows": 417919,
+      "fraud": 255,
+      "fraud_rate_pct": 0.061017,
+      "amount_sum": 58067765398.42,
+      "amount_median": 67420.13
+    },
+    {
+      "day": "10",
+      "rows": 392945,
+      "fraud": 282,
+      "fraud_rate_pct": 0.071766,
+      "amount_sum": 65190352177.02,
+      "amount_median": 76294.75
+    },
+    {
+      "day": "11",
+      "rows": 417859,
+      "fraud": 262,
+      "fraud_rate_pct": 0.062701,
+      "amount_sum": 60328661711.6,
+      "amount_median": 70909.35
+    },
+    {
+      "day": "12",
+      "rows": 349776,
+      "fraud": 298,
+      "fraud_rate_pct": 0.085197,
+      "amount_sum": 57988498474.36,
+      "amount_median": 61127.68
+    },
+    {
+      "day": "13",
+      "rows": 428583,
+      "fraud": 242,
+      "fraud_rate_pct": 0.056465,
+      "amount_sum": 138673068091.95,
+      "amount_median": 83592.6
+    },
+    {
+      "day": "14",
+      "rows": 397876,
+      "fraud": 246,
+      "fraud_rate_pct": 0.061828,
+      "amount_sum": 100037360294.78,
+      "amount_median": 78241.07
+    },
+    {
+      "day": "15",
+      "rows": 401282,
+      "fraud": 250,
+      "fraud_rate_pct": 0.0623,
+      "amount_sum": 77472364656.07,
+      "amount_median": 75699.9
+    },
+    {
+      "day": "16",
+      "rows": 375594,
+      "fraud": 252,
+      "fraud_rate_pct": 0.067094,
+      "amount_sum": 67890541472.4,
+      "amount_median": 74344.04
+    },
+    {
+      "day": "17",
+      "rows": 425766,
+      "fraud": 320,
+      "fraud_rate_pct": 0.075159,
+      "amount_sum": 74250134002.8,
+      "amount_median": 77498.22
+    },
+    {
+      "day": "18",
+      "rows": 20999,
+      "fraud": 268,
+      "fraud_rate_pct": 1.276251,
+      "amount_sum": 3711531300.35,
+      "amount_median": 64193.4
+    },
+    {
+      "day": "19",
+      "rows": 11300,
+      "fraud": 256,
+      "fraud_rate_pct": 2.265487,
+      "amount_sum": 1936895543.14,
+      "amount_median": 51788.9
+    },
+    {
+      "day": "20",
+      "rows": 19727,
+      "fraud": 236,
+      "fraud_rate_pct": 1.19633,
+      "amount_sum": 3596373218.52,
+      "amount_median": 68938.02
+    },
+    {
+      "day": "21",
+      "rows": 24593,
+      "fraud": 272,
+      "fraud_rate_pct": 1.106006,
+      "amount_sum": 4840421321.64,
+      "amount_median": 71538.66
+    },
+    {
+      "day": "22",
+      "rows": 53437,
+      "fraud": 256,
+      "fraud_rate_pct": 0.479069,
+      "amount_sum": 9515278618.26,
+      "amount_median": 65000.68
+    },
+    {
+      "day": "23",
+      "rows": 51012,
+      "fraud": 216,
+      "fraud_rate_pct": 0.42343,
+      "amount_sum": 8194745997.95,
+      "amount_median": 69404.83
+    },
+    {
+      "day": "24",
+      "rows": 32709,
+      "fraud": 280,
+      "fraud_rate_pct": 0.856034,
+      "amount_sum": 5243509370.05,
+      "amount_median": 73445.99
+    },
+    {
+      "day": "25",
+      "rows": 57853,
+      "fraud": 240,
+      "fraud_rate_pct": 0.414845,
+      "amount_sum": 9177487327.86,
+      "amount_median": 69287.94
+    },
+    {
+      "day": "26",
+      "rows": 13885,
+      "fraud": 272,
+      "fraud_rate_pct": 1.958949,
+      "amount_sum": 2228709706.33,
+      "amount_median": 59442.9
+    },
+    {
+      "day": "27",
+      "rows": 8578,
+      "fraud": 280,
+      "fraud_rate_pct": 3.264164,
+      "amount_sum": 1756268796.76,
+      "amount_median": 85174.74
+    },
+    {
+      "day": "28",
+      "rows": 14661,
+      "fraud": 248,
+      "fraud_rate_pct": 1.691563,
+      "amount_sum": 3006718037.76,
+      "amount_median": 70240.42
+    },
+    {
+      "day": "29",
+      "rows": 54890,
+      "fraud": 260,
+      "fraud_rate_pct": 0.473675,
+      "amount_sum": 9357636452.07,
+      "amount_median": 73711.57
+    },
+    {
+      "day": "30",
+      "rows": 11287,
+      "fraud": 268,
+      "fraud_rate_pct": 2.374413,
+      "amount_sum": 1995900406.17,
+      "amount_median": 76091.34
+    },
+    {
+      "day": "31",
+      "rows": 272,
+      "fraud": 272,
+      "fraud_rate_pct": 100.0,
+      "amount_sum": 448086234.84,
+      "amount_median": 338364.14
+    }
+  ],
+  "by_hour_of_day": [
+    {
+      "hour_of_day": "0",
+      "rows": 27111,
+      "fraud": 358,
+      "fraud_rate_pct": 1.320497,
+      "amount_sum": 3200401133.58,
+      "amount_median": 15343.17
+    },
+    {
+      "hour_of_day": "1",
+      "rows": 9018,
+      "fraud": 372,
+      "fraud_rate_pct": 4.125083,
+      "amount_sum": 1555136461.33,
+      "amount_median": 16663.28
+    },
+    {
+      "hour_of_day": "2",
+      "rows": 2007,
+      "fraud": 326,
+      "fraud_rate_pct": 16.243149,
+      "amount_sum": 917807529.16,
+      "amount_median": 55046.74
+    },
+    {
+      "hour_of_day": "3",
+      "rows": 1241,
+      "fraud": 274,
+      "fraud_rate_pct": 22.078969,
+      "amount_sum": 452670433.94,
+      "amount_median": 54994.1
+    },
+    {
+      "hour_of_day": "4",
+      "rows": 1641,
+      "fraud": 366,
+      "fraud_rate_pct": 22.303473,
+      "amount_sum": 637355461.27,
+      "amount_median": 40975.4
+    },
+    {
+      "hour_of_day": "5",
+      "rows": 3420,
+      "fraud": 358,
+      "fraud_rate_pct": 10.467836,
+      "amount_sum": 733140777.32,
+      "amount_median": 18497.41
+    },
+    {
+      "hour_of_day": "6",
+      "rows": 8988,
+      "fraud": 328,
+      "fraud_rate_pct": 3.64931,
+      "amount_sum": 1342656886.21,
+      "amount_median": 13527.74
+    },
+    {
+      "hour_of_day": "7",
+      "rows": 26915,
+      "fraud": 368,
+      "fraud_rate_pct": 1.367267,
+      "amount_sum": 4771771726.72,
+      "amount_median": 41732.63
+    },
+    {
+      "hour_of_day": "8",
+      "rows": 283518,
+      "fraud": 341,
+      "fraud_rate_pct": 0.120275,
+      "amount_sum": 57230312371.27,
+      "amount_median": 78399.17
+    },
+    {
+      "hour_of_day": "9",
+      "rows": 425729,
+      "fraud": 375,
+      "fraud_rate_pct": 0.088084,
+      "amount_sum": 90728860570.56,
+      "amount_median": 87541.39
+    },
+    {
+      "hour_of_day": "10",
+      "rows": 445992,
+      "fraud": 324,
+      "fraud_rate_pct": 0.072647,
+      "amount_sum": 86836289140.77,
+      "amount_median": 88368.01
+    },
+    {
+      "hour_of_day": "11",
+      "rows": 483418,
+      "fraud": 339,
+      "fraud_rate_pct": 0.070126,
+      "amount_sum": 95365234623.53,
+      "amount_median": 89745.79
+    },
+    {
+      "hour_of_day": "12",
+      "rows": 468474,
+      "fraud": 346,
+      "fraud_rate_pct": 0.073857,
+      "amount_sum": 89606322363.92,
+      "amount_median": 90446.45
+    },
+    {
+      "hour_of_day": "13",
+      "rows": 439653,
+      "fraud": 353,
+      "fraud_rate_pct": 0.080291,
+      "amount_sum": 83019857921.19,
+      "amount_median": 87639.43
+    },
+    {
+      "hour_of_day": "14",
+      "rows": 416686,
+      "fraud": 341,
+      "fraud_rate_pct": 0.081836,
+      "amount_sum": 88134439201.48,
+      "amount_median": 87733.46
+    },
+    {
+      "hour_of_day": "15",
+      "rows": 441612,
+      "fraud": 345,
+      "fraud_rate_pct": 0.078123,
+      "amount_sum": 103510274373.14,
+      "amount_median": 88086.44
+    },
+    {
+      "hour_of_day": "16",
+      "rows": 439941,
+      "fraud": 353,
+      "fraud_rate_pct": 0.080238,
+      "amount_sum": 86449998969.93,
+      "amount_median": 85621.48
+    },
+    {
+      "hour_of_day": "17",
+      "rows": 580509,
+      "fraud": 343,
+      "fraud_rate_pct": 0.059086,
+      "amount_sum": 90907288926.9,
+      "amount_median": 81592.58
+    },
+    {
+      "hour_of_day": "18",
+      "rows": 647814,
+      "fraud": 342,
+      "fraud_rate_pct": 0.052793,
+      "amount_sum": 96483920076.5,
+      "amount_median": 75604.45
+    },
+    {
+      "hour_of_day": "19",
+      "rows": 553728,
+      "fraud": 340,
+      "fraud_rate_pct": 0.061402,
+      "amount_sum": 74928896033.23,
+      "amount_median": 59952.33
+    },
+    {
+      "hour_of_day": "20",
+      "rows": 247806,
+      "fraud": 347,
+      "fraud_rate_pct": 0.140029,
+      "amount_sum": 33951419898.48,
+      "amount_median": 41808.02
+    },
+    {
+      "hour_of_day": "21",
+      "rows": 194555,
+      "fraud": 351,
+      "fraud_rate_pct": 0.180412,
+      "amount_sum": 26461247101.59,
+      "amount_median": 26454.65
+    },
+    {
+      "hour_of_day": "22",
+      "rows": 141257,
+      "fraud": 323,
+      "fraud_rate_pct": 0.228661,
+      "amount_sum": 18034511954.75,
+      "amount_median": 16373.45
+    },
+    {
+      "hour_of_day": "23",
+      "rows": 71587,
+      "fraud": 300,
+      "fraud_rate_pct": 0.419071,
+      "amount_sum": 9133130823.0,
+      "amount_median": 14573.27
+    }
+  ],
+  "temporal_split_20_5_5": {
+    "train_days_1_20": {
+      "rows": 6039443,
+      "fraud": 5349,
+      "fraud_rate_pct": 0.088568,
+      "step_min": 1,
+      "step_max": 480
+    },
+    "validation_days_21_25": {
+      "rows": 219604,
+      "fraud": 1264,
+      "fraud_rate_pct": 0.575582,
+      "step_min": 481,
+      "step_max": 600
+    },
+    "test_days_26_30": {
+      "rows": 103301,
+      "fraud": 1328,
+      "fraud_rate_pct": 1.285564,
+      "step_min": 601,
+      "step_max": 720
+    },
+    "after_day_30": {
+      "rows": 272,
+      "fraud": 272,
+      "fraud_rate_pct": 100.0,
+      "step_min": 721,
+      "step_max": 743
+    }
+  },
+  "origin_repeat_profile": {
+    "unique_accounts": 6353307,
+    "rows": 6362620,
+    "accounts_seen_once": 6344009,
+    "accounts_seen_once_pct_of_accounts": 99.8537,
+    "rows_from_accounts_seen_once_pct": 99.7075,
+    "accounts_seen_2_plus": 9298,
+    "accounts_seen_5_plus": 0,
+    "accounts_seen_10_plus": 0,
+    "max_rows_per_account": 3,
+    "median_rows_per_account": 1.0,
+    "mean_rows_per_account": 1.0015
+  },
+  "destination_repeat_profile": {
+    "unique_accounts": 2722362,
+    "rows": 6362620,
+    "accounts_seen_once": 2262704,
+    "accounts_seen_once_pct_of_accounts": 83.1155,
+    "rows_from_accounts_seen_once_pct": 35.5625,
+    "accounts_seen_2_plus": 459658,
+    "accounts_seen_5_plus": 280200,
+    "accounts_seen_10_plus": 146629,
+    "max_rows_per_account": 113,
+    "median_rows_per_account": 1.0,
+    "mean_rows_per_account": 2.3372
+  },
+  "origin_prefix": [
+    {
+      "origin_prefix": "C",
+      "rows": 6362620,
+      "fraud": 8213,
+      "fraud_rate_pct": 0.129082,
+      "amount_sum": 1144392944759.77,
+      "amount_median": 74871.94
+    }
+  ],
+  "destination_prefix": [
+    {
+      "dest_prefix": "C",
+      "rows": 4211125,
+      "fraud": 8213,
+      "fraud_rate_pct": 0.195031,
+      "amount_sum": 1116299573621.4,
+      "amount_median": 158943.21
+    },
+    {
+      "dest_prefix": "M",
+      "rows": 2151495,
+      "fraud": 0,
+      "fraud_rate_pct": 0.0,
+      "amount_sum": 28093371138.37,
+      "amount_median": 9482.19
+    }
+  ],
+  "pair_repeat_profile": {
+    "unique_origin_destination_pairs": 6362620,
+    "pairs_seen_once": 6362620,
+    "pairs_seen_once_pct": 100.0,
+    "max_rows_per_pair": 1
+  },
+  "velocity_feasibility": {
+    "max_origin_rows_in_one_step": 2,
+    "origin_step_groups_with_2_plus_rows": 47,
+    "max_destination_rows_in_one_step": 32,
+    "destination_step_groups_with_2_plus_rows": 249148,
+    "destination_step_groups_with_5_plus_rows": 5625,
+    "max_origin_rows_in_one_day": 2,
+    "max_destination_rows_in_one_day": 93,
+    "destination_day_groups_with_5_plus_rows": 82511,
+    "accounts_receiving_transfer_then_cashout_later_or_same_step": 118
+  },
+  "amount": {
+    "all_quantiles": {
+      "0": 0.0,
+      "0.5": 74871.94,
+      "0.9": 365423.31,
+      "0.99": 1615979.47,
+      "0.999": 8956797.68,
+      "1": 92445516.64
+    },
+    "fraud_quantiles": {
+      "0": 0.0,
+      "0.5": 441423.44,
+      "0.9": 4521723.51,
+      "0.99": 10000000.0,
+      "0.999": 10000000.0,
+      "1": 10000000.0
+    },
+    "legit_quantiles": {
+      "0": 0.01,
+      "0.5": 74684.72,
+      "0.9": 364373.44,
+      "0.99": 1586064.17,
+      "0.999": 8449464.14,
+      "1": 92445516.64
+    }
+  },
+  "leakage_artifacts_documentation_only": {
+    "amount_equals_oldbalanceOrg": {
+      "pct_of_fraud_rows": 97.8205,
+      "pct_of_legit_rows": 0.0,
+      "rows_matching": 8034,
+      "fraud_rows_matching": 8034
+    },
+    "newbalanceOrig_equals_zero": {
+      "pct_of_fraud_rows": 98.0519,
+      "pct_of_legit_rows": 56.6774,
+      "rows_matching": 3609566,
+      "fraud_rows_matching": 8053
+    },
+    "oldbalanceDest_equals_zero": {
+      "pct_of_fraud_rows": 65.1528,
+      "pct_of_legit_rows": 42.475,
+      "rows_matching": 2704388,
+      "fraud_rows_matching": 5351
+    },
+    "newbalanceDest_equals_zero": {
+      "pct_of_fraud_rows": 49.8113,
+      "pct_of_legit_rows": 38.3252,
+      "rows_matching": 2439433,
+      "fraud_rows_matching": 4091
+    },
+    "amount_over_200000": {
+      "pct_of_fraud_rows": 66.6139,
+      "pct_of_legit_rows": 26.2511,
+      "rows_matching": 1673570,
+      "fraud_rows_matching": 5471
+    }
+  }
+}

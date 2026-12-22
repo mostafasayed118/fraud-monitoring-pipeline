@@ -1,0 +1,20 @@
+# Local database and generated artifacts
+.pgdata/
+__pycache__/
+*.pyc
+dbt/logs/
+dbt/target/
+.env
+
+# Source data: download PaySim from Kaggle, never commit it
+data/*.zip
+data/*.csv
+data/*.sha256.json
+
+# Generated bulk, regenerable with scripts/export_powerbi.py
+powerbi/data/alert_queue_rules_v1.csv
+
+# Run logs; small summaries, reports and the dashboard are kept as evidence
+output/*.log
+output/step3-summary-run1.json
+dbt/.user.yml

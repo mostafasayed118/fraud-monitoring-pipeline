@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      # Local development only, see .env.example. Never reuse outside your machine.
+      POSTGRES_DB: ${POSTGRES_DB:-fraud}
+      POSTGRES_USER: ${POSTGRES_USER:-fraud}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-fraud_local_only}
+    ports:
+      - "54329:5432"
+    volumes:
+      - fraud_pgdata:/var/lib/postgresql/data
+volumes:
+  fraud_pgdata:
