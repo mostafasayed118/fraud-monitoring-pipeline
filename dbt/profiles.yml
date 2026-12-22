@@ -1,0 +1,12 @@
+fraud_monitoring:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DBT_PG_HOST', 'localhost') }}"
+      port: "{{ env_var('DBT_PG_PORT', '54329') | int }}"
+      user: "{{ env_var('DBT_PG_USER', 'fraud') }}"
+      password: "{{ env_var('DBT_PG_PASSWORD', 'fraud_local_only') }}"
+      dbname: "{{ env_var('DBT_PG_DBNAME', 'fraud') }}"
+      schema: dbt_silver
+      threads: 4
