@@ -1,0 +1,86 @@
+version: 2
+models:
+  - name: stg_transactions
+    columns:
+      - name: transaction_key
+        tests: [unique, not_null]
+      - name: event_time
+        tests: [not_null]
+      - name: transaction_type
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['CASH_IN', 'CASH_OUT', 'DEBIT', 'PAYMENT', 'TRANSFER']
+      - name: amount
+        tests: [not_null]
+      - name: origin_account_id
+        tests: [not_null]
+      - name: destination_account_id
+        tests: [not_null]
+  - name: dim_account
+    columns:
+      - name: account_key
+        tests: [unique, not_null]
+      - name: account_id
+        tests: [unique, not_null]
+  - name: dim_time
+    columns:
+      - name: date_key
+        tests: [unique, not_null]
+      - name: step
+        tests: [unique, not_null]
+  - name: dim_transaction_type
+    columns:
+      - name: transaction_type_key
+        tests: [unique, not_null]
+      - name: transaction_type
+        tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['CASH_IN', 'CASH_OUT', 'DEBIT', 'PAYMENT', 'TRANSFER']
+  - name: fact_transactions
+    columns:
+      - name: transaction_key
+        tests: [unique, not_null]
+      - name: date_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_time')
+                field: date_key
+      - name: origin_account_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_account')
+                field: account_key
+      - name: destination_account_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_account')
+                field: account_key
+      - name: transaction_type_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_transaction_type')
+                field: transaction_type_key
+  - name: fact_scores
+    columns:
+      - name: transaction_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_transactions')
+                field: transaction_key
+      - name: score
+        tests: [not_null]
